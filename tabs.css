@@ -1,0 +1,90 @@
+.nav-tabs{position:sticky;top:0;z-index:45;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:space-between;width:100%;margin-bottom:24px;border-bottom:1px solid #1e1e1e;padding:14px 0 12px}
+
+.nav-tab{background:none;border:none;color:#777;font-family:'Roboto',Arial,sans-serif;font-size:18px;font-weight:700;letter-spacing:2px;text-transform:uppercase;cursor:pointer;padding:4px 0;transition:color .2s ease}
+.nav-tab:hover{color:#ccc}.nav-tab.active{color:#fff}
+.nav-indicator{position:absolute;bottom:-1px;left:0;height:2px;background:#e60000;transition:transform .28s cubic-bezier(.4,0,.2,1),width .28s cubic-bezier(.4,0,.2,1)}
+@media(max-width:640px){.nav-tab{font-size:14px;letter-spacing:1.4px}}
+.reel-desc{margin-top:24px;background:#0e0e0e;border:1px solid #222;padding:22px 24px;display:flex;flex-direction:column;gap:8px}
+.reel-desc-title{font-size:13px;font-weight:700;color:#fff;letter-spacing:1.5px;text-transform:uppercase}
+.reel-desc-text{font-size:14px;font-weight:300;color:#b0b0b0;line-height:1.6;letter-spacing:.3px}
+@media(max-width:640px){.reel-desc{padding:16px 18px}.reel-desc-text{font-size:13px}}
+.tab-stub{width:100%;aspect-ratio:16/9;background:#0e0e0e;border:1px dashed #242424;display:flex;align-items:center;justify-content:center;color:#555;font-size:14px;letter-spacing:1.5px;text-transform:uppercase}
+.contacts-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;width:100%}
+@media(max-width:680px){.contacts-grid{grid-template-columns:1fr;gap:16px}}
+.contact-card{background:#0e0e0e;border:1px solid #222;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:#fff;cursor:pointer;transition:border-color .2s,background .2s}
+.contact-card:hover{border-color:#e60000;background:#141414}
+.contact-info{display:flex;flex-direction:column;gap:6px}
+.contact-label{font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#777}
+.contact-value{font-size:16px;font-weight:500;color:#fff}
+.contact-badge{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#e60000;padding:4px 8px;border:1px solid #333;border-radius:3px}
+.reels-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;width:100%}
+@media(max-width:680px){.reels-grid{gap:10px}}
+.reel-card{position:relative;width:100%;aspect-ratio:9/16;background:#0e0e0e;overflow:hidden;cursor:pointer;--plyr-color-main:#e60000;--plyr-font-family:'Roboto',Arial,sans-serif;--plyr-font-size-time:12px}
+.reel-card .plyr,.reel-card video{width:100%;height:100%}
+.reel-card:not(:fullscreen) .plyr__controls,.reel-card:not(:fullscreen) .plyr__control--overlaid{display:none!important}
+.reel-card:not(:fullscreen) .plyr__poster{opacity:1!important;transition:opacity .2s ease}
+.reel-card.is-hovering:not(:fullscreen) .plyr__poster{opacity:0!important}
+.reel-duration{position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,.78);color:#fff;font-size:12px;font-weight:500;padding:3px 7px;border-radius:4px;z-index:12;pointer-events:none;font-variant-numeric:tabular-nums}
+@media(max-width:680px){.reel-duration{bottom:6px;right:6px;font-size:10px;padding:2px 5px}}
+.reel-card:fullscreen .reel-duration{display:none}
+.reel-card:fullscreen{width:100vw;height:100vh;aspect-ratio:auto;background:#000;cursor:default}
+.reel-card:fullscreen video{object-fit:contain}
+.reel-card:fullscreen [data-plyr="fullscreen"] .icon--not-pressed{display:none!important}
+.reel-card:fullscreen [data-plyr="fullscreen"] .icon--pressed{display:block!important}
+.reel-placeholder{width:100%;aspect-ratio:9/16;background:#0e0e0e;border:1px dashed #242424;display:flex;align-items:center;justify-content:center;color:#555;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;text-align:center;padding:8px}
+.reel-card:not(:fullscreen) .plyr{min-width:0!important;width:100%!important;height:100%!important}
+.reel-card:not(:fullscreen) .plyr__video-wrapper{padding-bottom:0!important;height:100%!important;width:100%!important;background:#000!important}
+.reel-card:not(:fullscreen) .plyr__poster{display:none!important}
+.reel-card:not(:fullscreen) video{width:100%!important;height:100%!important;object-fit:cover!important;transition:opacity .22s ease}
+.reel-card.is-frozen:not(:fullscreen) video{opacity:.42!important}
+.reel-item{display:flex;flex-direction:column;gap:8px}
+.reel-item{display:flex;flex-direction:column;gap:8px}
+.reel-caption{padding:0 2px;font-size:13px;font-weight:500;color:#e0e0e0;letter-spacing:.2px}
+.reel-year{font-weight:400;color:#666;font-variant-numeric:tabular-nums}
+@media(max-width:680px){.reel-caption{font-size:11px}}
+/* Вкладка WORKS: сетка 2x2 на ПК и телефонах */
+.works-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;width:100%}
+@media(max-width:680px){.works-grid{gap:10px}}
+.work-card{aspect-ratio:16/9}
+/* Плавная горизонтальная лента вкладок (как в YouTube) */
+.tabs-viewport{width:100%;overflow:hidden;position:relative;transition:height .32s cubic-bezier(.22,1,.36,1)}
+
+.tabs-track{display:flex;width:100%;align-items:flex-start;will-change:transform;transition:transform .34s cubic-bezier(.22,1,.36,1)}
+.tabs-track.is-dragging{transition:none!important}
+.tab-panel{flex:0 0 100%;width:100%;min-width:100%;display:block}
+.tab-panel:not(.active){max-height:100vh;overflow:hidden}
+
+/* Боковые стрелки перелистывания на ПК */
+.side-arrow{position:fixed;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(18,18,18,.88);border:1px solid #2a2a2a;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:50;transition:background .2s,border-color .2s,opacity .2s,transform .2s}
+.side-arrow:hover{background:#e60000;border-color:#e60000;transform:translateY(-50%) scale(1.06)}
+.side-arrow.left{left:max(16px,calc((100vw - 960px)/4 - 22px))}
+.side-arrow.right{right:max(16px,calc((100vw - 960px)/4 - 22px))}
+.side-arrow.is-hidden{opacity:0;pointer-events:none}
+.side-arrow svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:1080px){.side-arrow{display:none!important}}
+/* Кастомный скроллер для ПК справа от блоков (с крупными стрелками сверху и снизу) */
+.pc-scroller,.mob-scroll-btns{display:none}
+@media(min-width:1060px){
+  html,body{scrollbar-width:none;-ms-overflow-style:none}
+  html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
+  .pc-scroller{position:fixed;top:68px;bottom:24px;left:calc(50vw + 492px);width:24px;display:flex;flex-direction:column;align-items:center;gap:6px;z-index:46;user-select:none}
+  .pc-scroll-btn{width:24px;height:24px;border-radius:4px;background:#141414;border:1px solid #2e2e2e;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 24px;transition:background .15s,border-color .15s}
+  .pc-scroll-btn:hover{background:#e60000;border-color:#e60000}
+  .pc-scroll-btn svg{width:14px;height:14px;fill:currentColor}
+  .pc-scroll-track{position:relative;width:8px;flex:1 1 auto;background:#141414;border:1px solid #222;border-radius:4px;cursor:pointer}
+  .pc-scroll-thumb{position:absolute;top:0;left:-1px;width:8px;min-height:36px;background:#e60000;border-radius:4px;cursor:grab;transition:background .15s}
+  .pc-scroll-thumb:hover,.pc-scroll-thumb.dragging{background:#ff2a2a;cursor:grabbing}
+}
+
+/* Плавающие стрелки вверх/вниз для телефона */
+@media(max-width:1059px){
+  .mob-scroll-btns{position:fixed;right:14px;bottom:18px;display:flex;flex-direction:column;gap:10px;z-index:48}
+  .mob-scroll-btn{width:40px;height:40px;border-radius:50%;background:rgba(18,18,18,.9);border:1px solid #2e2e2e;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .mob-scroll-btn:active{background:#e60000;border-color:#e60000}
+  .mob-scroll-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+}
+:fullscreen .pc-scroller,:fullscreen .mob-scroll-btns{display:none!important}
+
+
+
+

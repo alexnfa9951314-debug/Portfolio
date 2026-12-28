@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Showreel</title>
+<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="tabs.css?v=12">
+</head>
+<body>
+<main class="container">
+  <nav class="nav-tabs" id="navTabs">
+    <button type="button" class="nav-tab active" data-tab="tab-showreel">SHOWREEL</button>
+    <button type="button" class="nav-tab" data-tab="tab-reels">REELS</button>
+    <button type="button" class="nav-tab" data-tab="tab-works">WORKS</button>
+    <div class="nav-indicator" id="navIndicator"></div>
+  </nav>
+
+  <!-- Начало карусели вкладок -->
+  <div class="tabs-viewport" id="tabsViewport">
+  <div class="tabs-track" id="tabsTrack">
+
+    <div id="tab-showreel" class="tab-panel active">
+      <div class="showreel-box" id="showreelBox">
+        <div class="seek-feedback left" id="seekLeft">-5 сек</div>
+        <div class="seek-feedback right" id="seekRight">+5 сек</div>
+        <div class="volume-feedback" id="volumeFeedback">100%</div>
+        <video id="player" playsinline controls loop preload="auto" data-poster="cover.jpg"><source src="showreel.mp4" type="video/mp4"/></video>
+      </div>
+
+      <div class="reel-desc">
+        <div class="reel-desc-title">ABOUT</div>
+        <div class="reel-desc-text">A non-commercial spec piece produced to demonstrate post-production capabilities within the Premiere Pro and After Effects pipeline, integrating AI-driven tools for visual stylization and workflow efficiency.</div>
+      </div>
+
+      <h2 class="section-title">BREAKDOWN</h2>
+      <section class="breakdown-grid">
+        <div class="ba-card" data-ba>
+          <video class="ba-after" autoplay loop muted playsinline preload="auto"><source src="after1.mp4" type="video/mp4"></video>
+          <div class="ba-before-wrap"><video class="ba-before" autoplay loop muted playsinline preload="auto"><source src="before1.mp4" type="video/mp4"></video></div>
+          <span class="ba-tag before">Before</span><span class="ba-tag after">After</span>
+          <div class="ba-divider"><div class="ba-handle">⇄</div></div>
+        </div>
+
+        <div class="ba-single">
+          <video autoplay loop muted playsinline preload="auto"><source src="3D%20camera%20scene.mp4" type="video/mp4"></video>
+          <span class="ba-tag after">3D scene</span>
+        </div>
+
+        <div class="ba-single" data-sfx-card>
+          <video autoplay loop muted playsinline preload="auto"><source src="sfx.mp4" type="video/mp4"></video>
+          <span class="ba-tag after">SFX</span>
+        </div>
+
+        <div class="ba-card" data-ba>
+          <video class="ba-after" autoplay loop muted playsinline preload="auto"><source src="after2.mp4" type="video/mp4"></video>
+          <div class="ba-before-wrap"><video class="ba-before" autoplay loop muted playsinline preload="auto"><source src="before2.mp4" type="video/mp4"></video></div>
+          <span class="ba-tag before">Before</span><span class="ba-tag after">After</span>
+          <div class="ba-divider"><div class="ba-handle">⇄</div></div>
+        </div>
+      </section>
+
+      <h2 class="section-title">SOFT</h2>
+      <section class="soft-grid">
+        <div class="soft-card"><div class="soft-name">Premiere Pro</div><div class="soft-skills">Editing, SFX</div></div>
+        <div class="soft-card"><div class="soft-name">After Effects</div><div class="soft-skills">Motion graphics, VFX, Compositing, 3D</div></div>
+        <div class="soft-card"><div class="soft-name">DaVinci Resolve</div><div class="soft-skills">Color grading</div></div>
+        <div class="soft-card"><div class="soft-name">AI Tools</div><div class="soft-skills">Image &amp; Video generation, Upscaling, Style transfer, Visual references</div></div>
+      </section>
+    </div>
+
+    <div id="tab-reels" class="tab-panel">
+      <section class="reels-grid">
+        <div class="reel-item">
+          <div class="reel-card">
+            <video playsinline loop muted preload="auto"><source src="reel1.mp4" type="video/mp4"></video>
+            <span class="reel-duration">0:00</span>
+          </div>
+          <div class="reel-caption">Arpoool Design <span class="reel-year">(2023)</span></div>
+        </div>
+        <div class="reel-item">
+          <div class="reel-card">
+            <video playsinline loop muted preload="auto"><source src="reel6.mp4" type="video/mp4"></video>
+            <span class="reel-duration">0:00</span>
+          </div>
+          <div class="reel-caption">Personal Project <span class="reel-year">(2026)</span></div>
+        </div>
+        <div class="reel-item">
+          <div class="reel-card">
+            <video playsinline loop muted preload="auto"><source src="reel3.mp4" type="video/mp4"></video>
+            <span class="reel-duration">0:00</span>
+          </div>
+          <div class="reel-caption">KHS <span class="reel-year">(2025)</span></div>
+        </div>
+        <div class="reel-item">
+          <div class="reel-card">
+            <video playsinline loop muted preload="auto"><source src="reel4.mp4" type="video/mp4"></video>
+            <span class="reel-duration">0:00</span>
+          </div>
+          <div class="reel-caption">Serene Pharma <span class="reel-year">(2024)</span></div>
+        </div>
+        <div class="reel-item">
+          <div class="reel-card">
+            <video playsinline loop muted preload="auto"><source src="reel5.mp4" type="video/mp4"></video>
+            <span class="reel-duration">0:00</span>
+          </div>
+          <div class="reel-caption">ReelsApp <span class="reel-year">(2023)</span></div>
+        </div>
+        <div class="reel-item">
+          <div class="reel-card">
+            <video playsinline loop muted preload="auto"><source src="reel2.mp4" type="video/mp4"></video>
+            <span class="reel-duration">0:00</span>
+          </div>
+          <div class="reel-caption">AANBA <span class="reel-year">(2022)</span></div>
+        </div>
+      </section>
+    </div>
+
+    <div id="tab-works" class="tab-panel">
+      <section class="works-grid">
+        <div class="reel-item">
+          <div class="reel-card work-card">
+            <video playsinline loop muted preload="auto"><source src="work1.mp4" type="video/mp4"></video>
+            <span class="reel-duration">0:00</span>
+          </div>
+          <div class="reel-caption">Dynamic Short Edit <span class="reel-year">(2022)</span></div>
+        </div>
+        <div class="reel-item">
+          <div class="reel-card work-card">
+            <video playsinline loop muted preload="auto"><source src="work2.mp4" type="video/mp4"></video>
+            <span class="reel-duration">0:00</span>
+          </div>
+          <div class="reel-caption">Movie Trailer <span class="reel-year">(2022)</span></div>
+        </div>
+        <div class="reel-item">
+          <div class="reel-card work-card">
+            <video playsinline loop muted preload="auto"><source src="work3.mp4" type="video/mp4"></video>
+            <span class="reel-duration">0:00</span>
+          </div>
+          <div class="reel-caption">Chelsea Pub <span class="reel-year">(2022)</span></div>
+        </div>
+        <div class="reel-item">
+          <div class="reel-card work-card">
+            <video playsinline loop muted preload="auto"><source src="work4.mp4" type="video/mp4"></video>
+            <span class="reel-duration">0:00</span>
+          </div>
+          <div class="reel-caption">Match TV <span class="reel-year">(2022)</span></div>
+        </div>
+      </section>
+
+      <div class="reel-desc">
+        <div class="reel-desc-title">ABOUT</div>
+        <div class="reel-desc-text">Creative works produced in 2022 during my video editing training.</div>
+      </div>
+    </div>
+
+  </div>
+  </div>
+  <!-- Конец карусели вкладок -->
+
+  <h2 class="section-title">CONTACTS</h2>
+  <section class="contacts-grid">
+    <a href="https://t.me/Dreamer_AE" target="_blank" rel="noopener" class="contact-card">
+      <div class="contact-info"><span class="contact-label">Telegram</span><span class="contact-value">@Dreamer_AE</span></div>
+      <span class="contact-badge">Open ↗</span>
+    </a>
+    <a href="mailto:alexnfa9951314@gmail.com" class="contact-card" id="emailCard" data-email="alexnfa9951314@gmail.com">
+      <div class="contact-info"><span class="contact-label">Email</span><span class="contact-value">alexnfa9951314@gmail.com</span></div>
+      <span class="contact-badge" id="emailBadge">Mail ↗</span>
+    </a>
+  </section>
+</main>
+
+<button type="button" class="side-arrow left is-hidden" id="prevTabBtn" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+<button type="button" class="side-arrow right" id="nextTabBtn" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>
+
+<script src="player.js?v=3"></script>
+<script src="breakdown.js?v=3"></script>
+<script src="reels.js?v=5"></script>
+<script src="nav.js?v=7"></script>
+<script src="scroll.js?v=1"></script>
+
+</body>
+</html>
